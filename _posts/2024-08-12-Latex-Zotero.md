@@ -1011,6 +1011,10 @@ BibTeX exporter: ✅
 Q: How to rotate a pdf page?  
 A: Got to **thumbnail view**, right click on the page you want to rotate, and choose "Rotate Left" or "Rotate Right". 
 
+Or Edit > Rotate Page Left/Right 
+
+<img src="{{site.baseurl}}/images/zotero rotate page.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:40%;" />
+
 --------------------------------------------------------------------------------
 
 Q: What are the differences between `Based Directory` and `Data Directory`?  
