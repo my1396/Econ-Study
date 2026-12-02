@@ -243,6 +243,7 @@ Dow Jones US Thematic Indices are equal-weighted. See Methodology [HERE](https:/
 It's important that we use market-neutral indices to replace the factors. A value or large-cap index or ETF would not do the trick, as these only cover the long side.
 
 
+[Global Factor Data](https://jkpfactors.com/data?s=factor&r=all_countries&t=all_themes&u=all_stocks&f=monthly&w=vw&fmt=zip)
 
 ___
 

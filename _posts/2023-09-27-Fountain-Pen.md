@@ -14,15 +14,20 @@ tag: life
 
 笔尖是损耗品，用3-5年会消耗到某些角度开始刮纸，笔尖变粗的情况。此时选择换笔尖就好。因此最好选择容易换笔尖的笔。暗尖笔不容易换笔尖。
 
-笔尖粗细选择：
+(自有) 笔尖粗细选择：
 
-- Lamy 首选 EF 尖 (Accent 是F尖)；F 尖有点儿粗，但是顺滑 (Safari 为 F 尖)。
+- Lamy 首选 EF 尖 (Accent 是 F 尖)；F 尖略有点儿粗，但是顺滑 (Safari 为 F 尖)。
+  
+  德系笔尖偏硬，不容易写出笔锋。适合英文。
+
+  买了 Lamy Accent F尖, 更多是为了颜值，其木质笔握温润优雅，比普通塑料笔握质感好很多。
+  纸张密度不够或者发潮时，F尖还是会刮纸。比较粗，粗细程度相当于日系的 M 尖。
 
 - 日系买 M 尖。
+  
+  Sailor 14K M 尖，写感偏软弹，容易出锋，控制更精准。个人偏好: 日系 > 德系。 
 
-笔尖打磨: 我的方法主要参考SBRE Brown、Brian Goulet和Pen Habit 这三大家的YouTube视频，中间夹杂我自己的经验体会。
-
-<https://www.gouletpens.com/pages/anatomy-of-a-fountain-pen>
+[钢笔结构](https://www.gouletpens.com/pages/anatomy-of-a-fountain-pen)
 
 ![image-20230608090549116](https://drive.google.com/thumbnail?id=1CGEiebYAoUOZFqiZJRr7hoWJ2Rcdp0fh&sz=w1000)
 
@@ -30,16 +35,16 @@ tag: life
 
 <img src="https://drive.google.com/thumbnail?id=1COzIkjRwWhqTLNKyAMVkuMhHGuIKMLB5&sz=w1000" alt="image-20230608090741209" style="zoom:30%;" />
 
-专有名词翻译 <https://www.bilibili.com/read/cv3319159/>
+[专有名词翻译](https://www.bilibili.com/read/cv3319159/)
 
 How far to dip the nib in the bottle?
 
->   Nib and part of the section.
+> Nib and part of the section. 笔尖要全部浸入墨水中。
 
 Fountain pen   (钢笔)
 ballpoint pen   (圆珠笔)
 Rollerball pen  (滚珠笔)
-16-18g 重量最佳, 15-20g之间为好, **20g以下**， 30g会嫌重。
+16-18g 重量最佳, <span class="env-green">15-20g</span> 之间为好, **控制在 20g 以下**， 30g 会嫌重。
 
 Pilot Metropolitan comes with both a cartridge and an empty converter, whereas a Lamy Safari comes only with a cartridge.
 
@@ -61,11 +66,11 @@ Is it worth replacing the nib? Will it cause leakage when writing?
 
 
 
-写乐四季织14K MF
+写乐四季织 14K MF
 
 百乐743 FM测评: <https://www.bilibili.com/video/BV1pz4y167sy/?spm_id_from=333.337.search-card.all.click&vd_source=8b2f77d46ba39c403a6122be0d5d163f>
 
-#### **Pilot 百乐**
+#### Pilot 百乐
 
 系列: custom, capless, cocoon (MR2),  PRERA,  Elite95S (短钢).
 
@@ -187,7 +192,7 @@ Where to buy: **Awesomepens**
 
 
 
-#### **Sailor 写乐**
+#### Sailor 写乐
 
 -   <span style='color:#32CD32'>Sailor 21K</span> (14K升级版本)  2024, 笔尖书875 sailor, 容易出笔锋。重量21g, 非常合适。
 -   [Sailor 14K](https://www.iguanasell.co.uk/products/sailor-1911-standard-series-fountain-pen-black-gold-trim-11-1219-420?variant=34607874001) 1911 Realo 象牙白，国内¥500上下。
@@ -357,7 +362,7 @@ https://www.bilibili.com/video/BV1RP411674x/?vd_source=8b2f77d46ba39c403a6122be0
 
 
 
-**Sheaffer 犀飞利 **美国
+**Sheaffer 犀飞利** 美国
 
 **Waterman 水人 威迪文** 法国品牌 海韵 
 

@@ -116,6 +116,16 @@ ref:
 
 --------------------------------------------------------------------------------
 
+**Export pdf with annotations**
+
+Annotations are stored in Zotero's database, not visible in the pdf if you open with another pdf reader. 
+
+To export annotation, go to File > Save As, then all your annotations will be exported to the pdf, which will be visible in other pdf readers.
+
+
+
+--------------------------------------------------------------------------------
+
 **Add new items**
 
 - **Add by Identifier**: Click the magic wand icon 🪄 in the toolbar > Paste DOI, ISBN or arXiv ID of the citation > Press Enter.

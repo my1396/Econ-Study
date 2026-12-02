@@ -498,6 +498,10 @@ commutative property: 交换律
 
 associative property: 结合律
 
+opposite / additive inverse: 相反数 a and -a are additive inverses of each other.
+
+reciprocal / multiplicative inverse: 倒数 a and 1/a are multiplicative inverses of each other.
+
 ___
 
 **Fractions in word**
