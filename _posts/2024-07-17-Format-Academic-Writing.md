@@ -656,6 +656,7 @@ This one is simple enough: never double up periods.
 A more general rule: when an abbreviation comes at the end of a sentence, only one full stop is written. 
 
 
+--------------------------------------------------------------------------------
 
 **Forward Slashes** (/)
 
@@ -669,7 +670,8 @@ A more general rule: when an abbreviation comes at the end of a sentence, only o
 
 
 
-___
+--------------------------------------------------------------------------------
+
 
 **Ellipsis**
 
@@ -681,9 +683,13 @@ ___
 
 - Preceding punctuation can be omitted, unless needed for comprehension (e.g. a question mark or exclamation mark). 
 
+--------------------------------------------------------------------------------
+
+- Avoid using **colons** and **em dashes** in academic writing.
 
 
-___
+--------------------------------------------------------------------------------
+
 
 ### Quotation Marks
 
@@ -976,7 +982,7 @@ Another example:
 
 其他单复数
 
-Effect vs Effects
+**Effect vs Effects**
 
 - If it's multiple consequences, channels, or types of impact, use plural "effects".
   
@@ -988,6 +994,12 @@ Effect vs Effects
 
 
 - A specific impact, use singular "effect".
+
+--------------------------------------------------------------------------------
+
+**Variables** could be followed by a singular verb.
+
+- $x$ is the log asset. $\varepsilon_{i,t}$ is the error term.
 
 
 --------------------------------------------------------------------------------

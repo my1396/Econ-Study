@@ -243,7 +243,7 @@ Dow Jones US Thematic Indices are equal-weighted. See Methodology [HERE](https:/
 It's important that we use market-neutral indices to replace the factors. A value or large-cap index or ETF would not do the trick, as these only cover the long side.
 
 
-[Global Factor Data](https://jkpfactors.com/data?s=factor&r=all_countries&t=all_themes&u=all_stocks&f=monthly&w=vw&fmt=zip)
+[Global Factor Data Repository by Jensen, Kelly, and Pedersen](https://jkpfactors.com/data?s=factor&r=all_countries&t=all_themes&u=all_stocks&f=monthly&w=vw&fmt=zip)
 
 ___
 
@@ -602,3 +602,9 @@ Professor [Bernt Arne Ødegaard](https://ba-odegaard.no) maintains a database of
 - You need to download the market return, risk-free rate, and factor returns (SMB and HML) separately, as they are in different files.
 
 - It is important to match return frequency, e.g., daily, monthly, etc.
+
+### GPR
+
+Geopolitical Risk Index (GPR) 
+
+[AI-GPR, Iacoviello and Tong](https://www.matteoiacoviello.com/ai_gpr.html)

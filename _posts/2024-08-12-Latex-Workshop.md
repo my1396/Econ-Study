@@ -833,6 +833,13 @@ See <a href="{{site.baseurl}}/2024/08/12/Latex-Zotero.html#zotero-cite">HERE</a>
 
 ## Overleaf Integration
 
+<div class="caution">
+I don't recommend using [Overleaf-Workshop](https://marketplace.visualstudio.com/items?itemName=iamhyc.overleaf-workshop) extension in general. 
+It does not support all features that VS Code provides. See [Caveats](#caveats) below.
+
+Overleaf-Workshop provides some convenient features but it does not come without a price. Most extensions does not support virtual workspace, so you will lose a lot of useful, maybe more essential, features of VS Code, especially AI integration.
+</div>
+
 Overleaf Workshop Extension: 
 
 - [GitHub repo](https://github.com/iamhyc/overleaf-workshop)
@@ -845,13 +852,23 @@ Overleaf is nice for collaboration, but you will <span class="env-orange">loss t
 
 | Keyboard Shortcut          | Action                                    |
 | -------------------------- | ----------------------------------------- |
-| `Opt` + `Cmd` + `B`        | <span class="env-green">Compile</span> on Overleaf server                   |
+| `Opt` + `Cmd` + `B`        | <span class="env-green">Compile</span> on Overleaf server |
+| `Opt` + `Cmd` + `V`        | View the compiled PDF file                |
 | <span class="env-green">`Cmd` + `S`</span> | After enable `compileOnSave`, save to compile automatically |
 | `Opt` + `Cmd` + `J`        | SyncTeX: Go to PDF from source (forward)  |
 | Double click (in PDF)      | SyncTeX: Go to source from PDF (backward) |
 
 
-Tex is compiled automatically when focus changes from the tex file, or you can manually trigger compiling by `Cmd` + `Opt` + `B` (or Command Palette: `Overleaf Workshop: Compile Project`). The PDF output will be in the `/.output/` folder in your project.
+Tex is compiled automatically when focus changes from the tex file, or you can manually trigger compiling by `Opt` + `Cmd` + `B` (or Command Palette: `Overleaf Workshop: Compile Project`). 
+
+**Note:** The usual Compile Button <i class="codicon codicon-run-compact env-green" aria-hidden="true" style="font-size:1.5em; vertical-align: middle;"></i> (supported by latex-workshop) does <span class="env-orange">NOT</span> work. You have to use the keyboard shortcut (⌥⌘B) or command palette to compile.
+
+
+The PDF output will be in the `/.output/` folder in your project. 
+Note that the PDF file is <span class="env-orange">NOT</span> automatically opened after compiling.
+You can double click the PDF file to open it, or use Palette command: `Overleaf Workshop: Open Compiled PDF` ( `Opt` + `Cmd` + `V`) to open the PDF file.
+Once you have opened the PDF file, the file will be updated automatically after each compilation.
+
 
 --------------------------------------------------------------------------------
 
@@ -865,15 +882,17 @@ Tex is compiled automatically when focus changes from the tex file, or you can m
 
   Real-time PDF preview as you type.
 
-  - Cmd + Option + B (on macOS) to compile, and
+  - Option + Cmd + B (on macOS) to compile, and
 
     The Overleaf server is <span class="env-green">**faster**</span> to compile than my local LaTeX Workshop. 🔥
 
     I am not sure why it's like this. Probably my local compile recipes are not efficient? 🤔
   
+  - `Opt` + `Cmd` + `V` to preview 
+  
   - <span class="env-green">**Auto compile on save**</span>
     
-    You can manually compile using `Cmd` + `Option` + `B`. But to make life easier, you can enable auto compile on save by addting the following setting to your `settings.json`:
+    You can manually compile using `Opt` + `Cmd` + `B`. But to make life easier, you can enable auto compile on save by addting the following setting to your `settings.json`:
 
     ```json
     "files.autoSave": "onFocusChange",
@@ -884,12 +903,12 @@ Tex is compiled automatically when focus changes from the tex file, or you can m
 
     This way, when you save the tex file or change focus away from the tex file, the document will be compiled automatically on Overleaf server.
   
-  - Cmd + Option + V to preview 
-
   The [compiling](https://github.com/overleaf-workshop/Overleaf-Workshop/blob/master/docs/wiki.md#compile-the-project) is done on Overleaf servers. 
   The pdf output together with all auxiliary files will be in a folder named `/.output/` in your project.
   
   Your local latex compiler, such as Latex Workshop, <span class="env-orange">won't</span> work here.
+
+  Overleaf-Workshop supports **Intellisense** though.
 
 - **Nice PDF viewer** that supports light and dark themes.
   
@@ -925,6 +944,20 @@ Tex is compiled automatically when focus changes from the tex file, or you can m
 
 - Always requires internet connection to work.
 
+- Your local latex compiler, such as Latex Workshop, <span class="env-orange">won't</span> work here.
+
+  This means math auto-completion, snippets, and other features of LaTeX Workshop will not work in Overleaf Workshop.
+
+  Due to the [limitation of the virtual workspace](https://github.com/microsoft/vscode/wiki/Virtual-Workspaces#signal-whether-your-extension-can-handle-virtual-workspaces), most of the existing VS Code extensions does <span class="env-orange">NOT</span> work in the virtual workspace. [↩](https://github.com/overleaf-workshop/Overleaf-Workshop/blob/master/docs/wiki.md#q2-why-my-vs-code-plugin-eg-vscode-texlint-latex-utilities-does-not-work)
+
+- ‼️ AI extensions, such as Claude, <span class="env-orange">won't</span> work because the directory exists only on Overleaf server, whereas Claude requires a local directory to work. 
+
+  ```
+  Error message: Claude Code could not be started because there is no folder at /<project>.  
+  Restore that folder, or open a different one.  
+  View output logs · Troubleshooting resources
+  ```
+
 --------------------------------------------------------------------------------
 
 > 🎯 How to choose between Overleaf Cloud and LaTeX workshop local?
@@ -947,14 +980,26 @@ A workaround is to use [GitHub integration](https://docs.overleaf.com/integratio
 <img src="https://raw.githubusercontent.com/iamhyc/Overleaf-Workshop/master/docs/assets/demo01-login.gif" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
 
 1. Find Overleaf cookies:
+   
+   You have to login with cookies from an <span class="env-green">already logged-in</span> browser.
+   
+   <figure style="text-align: center;" markdown="0">
+   <img src="https://raw.githubusercontent.com/overleaf-workshop/Overleaf-Workshop/master/docs/assets/login_with_cookie.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
+   <figcaption>Google Chrome</figcaption>
+   </figure>
+   
+   <figure style="text-align: center;" markdown="0">
+   <img src="{{site.baseurl}}/images/overleaf cookies safari.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
+   <figcaption>Safari</figcaption>
+   </figure>
 
-   <img src="https://drive.google.com/thumbnail?id=1GMargv1kBL1PgZEeZrn31QZQcDoY-_vE&sz=w1000" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
+   Go to [Overleaf homepage](https://www.overleaf.com) in Chrome and log in to your account > Open the browser developer tools (F12), go to <span class="env-green">"Network"</span> tab > In the Filter field, type "project" > Click the project under "Name" column > Go to <span class="env-green">"Headers"</span> tab > Scroll down to "<span class="env-green">**Request Headers**</span>" section > Copy the value of <span class="env-green">"Cookie"</span> or "Set-Cookie" if in Safari.
 
-   Go to [Overleaf homepage](https://www.overleaf.com/project) in Chrome > Open the browser developer tools (F12), go to <span class="env-green">"Network"</span> tab > In the Filter field, type "project" > Click the project under "Name" column > Go to <span class="env-green">"Headers"</span> tab > Scroll down to "Request Headers" section > Copy the value of <span class="env-green">"Cookie"</span>.
+   The format of the Cookie value would be like: `overleaf_session2=...` or `sharelatex.sid=...`
 
 2. In VS code:
 
-   Go to the Overleaf Workshop extension, click "log in with cookies", paste the cookies you copied from the browser, and click "Log in".
+   Go to the Overleaf Workshop extension, click "Login with Cookies" > Paste the cookie you copied from the browser > Click "Log in".
 
 When the login is successful, you will see your Overleaf projects listed in the extension sidebar. And you will see the server status at the bottom left corner of VS Code.
 
@@ -1034,9 +1079,9 @@ A: Disable auto build on save. This way, you can have a smooth editing experienc
 ### Compiler Diagnostics
 
 
-When the compile fails or succeeds with warnings, the compiler diagnostics will be displayed in the editor with colored squiggles. You can hover on the squiggles to see the detailed information.
+When the compile fails or succeeds with warnings, the compiler diagnostics will be displayed in the editor with <span class="env-orange">colored squiggles</span>. You can hover on the squiggles to see the detailed information.
 
-The full compiler diagnostics are displayed in the "Problems" panel, which is located at the bottom of the VS Code window.
+The full compiler diagnostics are displayed in the "**Problems**" panel, which is located at the bottom of the VS Code window.
 
 
 Q: How to suppress Compile Checker Warnings in Problems Pane? Theses warnings will add a yellow/blue squiggly line under the text in the editor and highlight your file in yellow in the file explorer, which I find distracting and annoying.  
