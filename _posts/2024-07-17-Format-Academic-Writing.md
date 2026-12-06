@@ -997,9 +997,12 @@ Another example:
 
 --------------------------------------------------------------------------------
 
-**Variables** could be followed by a singular verb.
+**Subject-verb agreement**
 
-- $x$ is the log asset. $\varepsilon_{i,t}$ is the error term.
+- **Variables** should be followed by a singular verb.
+
+  $x$ is the log asset.  
+  $\varepsilon_{i,t}$ is the error term.
 
 
 --------------------------------------------------------------------------------
