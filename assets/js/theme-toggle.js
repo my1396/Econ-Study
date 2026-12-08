@@ -138,6 +138,21 @@
     });
   }
 
+  // Print in light mode: switch just before printing, switch back afterwards
+  let themeBeforePrint = null;
+  window.addEventListener('beforeprint', function() {
+    themeBeforePrint = document.documentElement.getAttribute('data-theme');
+    if (themeBeforePrint !== 'light') {
+      applyTheme('light');
+    }
+  });
+  window.addEventListener('afterprint', function() {
+    if (themeBeforePrint && themeBeforePrint !== 'light') {
+      applyTheme(themeBeforePrint);
+    }
+    themeBeforePrint = null;
+  });
+
   // Run when DOM is ready
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function() {

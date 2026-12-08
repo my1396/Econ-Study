@@ -1312,3 +1312,44 @@ span[style*="#00CC66"]>a {
   border-left-color: #d35400;
 }
 
+/**
+ * Print / Save as PDF
+ */
+@page {
+  margin: 15mm 12mm;
+}
+
+@media print {
+  /* Leave out the site header (search, theme toggle), footer and back-to-top arrow */
+  .site-header,
+  .site-footer,
+  .top-link {
+    display: none;
+  }
+
+  /* Keep background colors and text-colored mask icons as on screen */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* The TOC is position: fixed on screen, which repeats it on every printed page.
+     Print it once, under the post title. */
+  .toc {
+    position: static;
+    width: auto;
+    max-height: none;
+    overflow: visible;
+    box-shadow: none;
+    margin: 0 0 1.5em 0;
+  }
+
+  /* Padding after the post can spill onto an extra blank page */
+  main.page-content,
+  main.page-content > .wrapper,
+  article.post {
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+}
+
