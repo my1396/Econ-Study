@@ -7,7 +7,7 @@ update: 2026-12-08
 
 <a class="top-link hide" href="#" id="js-top">↑</a>
 
-This page introduces how appeals (klage) work in WISEflow. It introduces where to find the student appeals, the marking tool layout, and how to finalize the grades.
+This post introduces how appeals (klager) work in WISEflow. It introduces where to find the student appeals, the marking tool layout, and how to finalize the grades.
 
 ## Re-marking (Klage) Overview
 
@@ -64,13 +64,13 @@ After you have finished marking, you can convert the marks to A to F grades.
 
 2. Click <span style="color:red; font-size:1.2em">③</span> **Apply scaled grades** to convert the marks to A–F grades based on the thresholds you set in the grade scaler.
    
-   A pop-up window will show. Tick the check box to confirm apply the new scales > Click Confirm.
+   A pop-up window will show. Tick the checkbox to confirm applying the new scales > Click **Confirm**.
 
    <img src="{{site.baseurl}}/images/wiseflow confirm apply scales.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
 
 3. Click <span style="color:red; font-size:1.2em">④</span> **Submit all** to finalize the grades.
 
-   Once submitted, the grades will be locked and you will not be able to change them anymore.
+   Once submitted, the grades will be locked and you will <span class="env-orange">NOT</span> be able to change them anymore.
 
 --------------------------------------------------------------------------------
 
