@@ -1317,6 +1317,13 @@ span[style*="#00CC66"]>a {
  */
 @page {
   margin: 15mm 12mm;
+
+  /* Page number at the bottom of each page (Chrome 131+, Edge, Prince) */
+  @bottom-center {
+    content: counter(page);
+    font-size: 9pt;
+    color: #666;
+  }
 }
 
 @media print {
