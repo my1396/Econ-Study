@@ -1329,9 +1329,14 @@ span[style*="#00CC66"]>a {
 @media print {
   /* Leave out the site header (search, theme toggle), footer and back-to-top arrow */
   .site-header,
-  .site-footer,
-  .top-link {
+  .site-footer {
     display: none;
+  }
+
+  /* !important: the screen rules ([data-theme] .top-link) are more specific
+     and set display: inline-flex, so the arrow printed once you had scrolled */
+  .top-link {
+    display: none !important;
   }
 
   /* Keep background colors and text-colored mask icons as on screen */

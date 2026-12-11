@@ -5,7 +5,7 @@ tag: programming
 update: 2026-08-29
 ---
 
-BenQ MA270U
+BenQ MA270U 明基 外接显示器 使用说明书
 
 - [BenQ Document](https://www.benq.eu/en-uk/support/downloads-faq/products/monitor/ma270u/manual.html)
 

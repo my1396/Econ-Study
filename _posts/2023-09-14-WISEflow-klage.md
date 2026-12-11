@@ -28,6 +28,16 @@ A: Go to the <img src="{{site.baseurl}}/images/wiseflow re-marking icon.svg" alt
 </figure>
 
 
+--------------------------------------------------------------------------------
+
+Q: Where is the <span class="env-green">**sensorveiledning**</span> (exam solutions)?  
+A: Choose "**Marking Instructions**" at the top of the exam page > "Marking Material" > Click the "Download" button.
+
+<img src="{{site.baseurl}}/images/wiseflow marking instructions.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
+
+--------------------------------------------------------------------------------
+
+
 ## Marking Tool Overview
 
 <figure markdown="0" style="display: table; margin-left: auto; margin-right: auto;">
@@ -41,6 +51,8 @@ A: Go to the <img src="{{site.baseurl}}/images/wiseflow re-marking icon.svg" alt
 <img src="https://help.wiseflow.net/hs-fs/hubfs/Marking%20and%20Reviewing/Using%20the%20Marking%20Tool/Marking%20Tool%20Layout/Submission%20Pane-1.jpg?width=1077&height=1161&name=Submission%20Pane-1.jpg" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:40%;" />
 
 Use <span class="env-red">**6**</span> "Manually marked" to filter the list of items to only those that require manual marking, i.e., open-response questions.  
+
+Click <span class="env-red">**8**</span> to insert scores (jump to "**Scoring**" pane below).
 
 See [HERE](https://help.wiseflow.net/service-centre/marking-tool-layout#flowmulti:~:text=hand%20Navigation%20Pane-,Submission,-Open%20the%20submission) for other functions of the Submission pane.
 
@@ -62,11 +74,19 @@ After you have finished marking, you can convert the marks to A to F grades.
    
    <img src="{{site.baseurl}}/images/wiseflow grade scaling.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
 
+   After setting thresholds, grades will be displayed in the "**Scaled grade**" column on the Marking overview page.
+
+   <img src="{{site.baseurl}}/images/wiseflow marking after adding scales.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
+
 2. Click <span style="color:red; font-size:1.2em">③</span> **Apply scaled grades** to convert the marks to A–F grades based on the thresholds you set in the grade scaler.
    
    A pop-up window will show. Tick the checkbox to confirm applying the new scales > Click **Confirm**.
 
    <img src="{{site.baseurl}}/images/wiseflow confirm apply scales.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
+   
+   The "**Grade**" column will be updated to the scaled grades and **"Marking progress**" becomes "Grade Inputted".
+
+   <img src="{{site.baseurl}}/images/wiseflow marking apply scaled grades.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
 
 3. Click <span style="color:red; font-size:1.2em">④</span> **Submit all** to finalize the grades.
 
