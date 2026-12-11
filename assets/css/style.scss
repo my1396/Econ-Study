@@ -1326,6 +1326,16 @@ span[style*="#00CC66"]>a {
   }
 }
 
+/* Printed table cell padding. html.print-measure applies it on screen for a
+   moment while script.js measures how wide each table will be when printed. */
+@mixin print-table-cell {
+  padding: 6px 8px;
+}
+html.print-measure table th,
+html.print-measure table td {
+  @include print-table-cell;
+}
+
 @media print {
   /* Leave out the site header (search, theme toggle), footer and back-to-top arrow */
   .site-header,
@@ -1354,6 +1364,26 @@ span[style*="#00CC66"]>a {
     overflow: visible;
     box-shadow: none;
     margin: 0 0 1.5em 0;
+  }
+
+  /* All tables: tighter cells, and keep each row on one page */
+  table th,
+  table td {
+    @include print-table-cell;
+  }
+  tr {
+    break-inside: avoid;
+  }
+
+  /* Tables wider than the page are scaled down just enough to fit.
+     Before printing, script.js stores each table's narrowest width and
+     indent; 100cqi is the printed width of the text column. Tables that
+     fit keep zoom 1. Without the script the zoom is left unset. */
+  .post-content {
+    container-type: inline-size;
+  }
+  .post-content table {
+    zoom: min(1, calc((100cqi - var(--print-table-indent) - 1px) / var(--print-table-width)));
   }
 
   /* Padding after the post can spill onto an extra blank page */

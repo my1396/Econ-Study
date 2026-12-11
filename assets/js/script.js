@@ -135,3 +135,34 @@ window.addEventListener('load', updateActiveTOCSection);
 function displayResult() {
   document.getElementById("myHeader").innerHTML = "Have a nice day!";
 }
+
+// Print: scale a table down when it would be wider than the page.
+// Just before printing, measure each table's narrowest possible width (with the
+// printed cell padding, see html.print-measure in style.scss) and its indent
+// (e.g. inside a list), and store them as CSS variables on the table. The print
+// CSS divides the printed width of the text column by them, so the scale follows
+// the paper size chosen in the print dialog, and tables that fit stay at 100%.
+(function() {
+    function contentWidth(el) {
+        const cs = getComputedStyle(el);
+        return el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    }
+
+    function measureTables() {
+        const root = document.documentElement;
+        root.classList.add('print-measure');
+        document.querySelectorAll('.post-content table').forEach(function(table) {
+            const textColumn = table.closest('.post-content');
+            const oldWidth = table.style.width;
+            table.style.width = 'min-content';
+            const width = table.getBoundingClientRect().width;
+            table.style.width = oldWidth;
+            const indent = contentWidth(textColumn) - contentWidth(table.parentElement);
+            table.style.setProperty('--print-table-width', Math.ceil(width) + 'px');
+            table.style.setProperty('--print-table-indent', Math.max(0, Math.round(indent)) + 'px');
+        });
+        root.classList.remove('print-measure');
+    }
+
+    window.addEventListener('beforeprint', measureTables);
+})();

@@ -66,7 +66,7 @@ See [HERE](https://help.wiseflow.net/service-centre/marking-tool-layout#flowmult
 
 ## Finalize Grades
 
-After you have finished marking, you can convert the marks to A to F grades.
+After you have finished marking, you can convert the marks to A–F grades.
 
 <img src="{{site.baseurl}}/images/wiseflow from marks to grade.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
 
@@ -74,11 +74,11 @@ After you have finished marking, you can convert the marks to A to F grades.
    
    <img src="{{site.baseurl}}/images/wiseflow grade scaling.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:30%;" />
 
-   After setting thresholds, grades will be displayed in the "**Scaled grade**" column on the Marking overview page.
+   After setting thresholds, grades will be displayed in the "**Scaled grade**" column on the Marking overview page. The "Grade" column is still empty until you click **Apply scaled grades**.
 
    <img src="{{site.baseurl}}/images/wiseflow marking after adding scales.png" alt="" style="display: block; margin-right: auto; margin-left: auto; zoom:80%;" />
 
-2. Click <span style="color:red; font-size:1.2em">③</span> **Apply scaled grades** to convert the marks to A–F grades based on the thresholds you set in the grade scaler.
+2. Click <span style="color:red; font-size:1.2em">③</span> **Apply scaled grades** to convert the marks to A–F grades based on the thresholds you set in the last step.
    
    A pop-up window will show. Tick the checkbox to confirm applying the new scales > Click **Confirm**.
 
