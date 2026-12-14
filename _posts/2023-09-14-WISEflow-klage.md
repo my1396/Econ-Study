@@ -12,7 +12,7 @@ This post introduces how appeals (klager) work in WISEflow. It introduces where 
 ## Re-marking (Klage) Overview
 
 Q: Where to find the appeals (klager) from students?  
-A: Go to the <img src="{{site.baseurl}}/images/wiseflow re-marking icon.svg" alt="Re-marking icon" style="display: inline; height: 1.2em; vertical-align: middle;" /> Marking tab > Click "**Re-marking**" on the top right corner of the page > You can find a list of all flows that you have been assigned to for re-marking purposes.
+A: Go to the <img src="{{site.baseurl}}/images/wiseflow re-marking icon.svg" alt="Re-marking icon" style="display: inline; height: 1.2em; vertical-align: middle;" /> Marking tab > Click "**Re-marking**" on the top right corner of the page > You can find a list of all flows that you have been assigned to for re-marking purposes. The flows will ONLY become visible once an appeal has been submitted. 
 
 
 <figure markdown="0" style="display: table; margin-left: auto; margin-right: auto;">
