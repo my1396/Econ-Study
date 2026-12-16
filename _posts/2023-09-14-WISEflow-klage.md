@@ -24,8 +24,27 @@ A: Go to the <img src="{{site.baseurl}}/images/wiseflow re-marking icon.svg" alt
 
 <figure markdown="0" style="display: table; margin-left: auto; margin-right: auto;">
 <img src="https://help.wiseflow.net/hs-fs/hubfs/Knowledge%20Base%20Import/6700339305372-1.png?width=1716&height=1251&name=6700339305372-1.png" alt="" style="margin-right: auto; margin-left: auto; zoom:80%;" />
-<figcaption>See <a href="https://help.wiseflow.net/service-centre/re-marking">Here</a> for meanings of each button.</figcaption>
+<figcaption>See <a href="https://help.wiseflow.net/service-centre/re-marking">Here</a> for the meanings of each button.</figcaption>
 </figure>
+
+
+--------------------------------------------------------------------------------
+
+**Deadline for re-marking (klage)**
+
+Please note that WISEflow records an <span class="env-green">individual appeal assessment deadline for each candidate</span>, set at **three weeks** from the date the appeal was submitted. Once this deadline has passed, examiners will no longer be able to register a grade. If an extension is required, please contact the case officer.
+
+**New grade**
+
+If the new grade differs by <span class="env-orange">two or more grade levels</span> from the original grade, a further assessment shall be made before the final grade is assigned, cf. [section 11-11, 3. sub-section of the Act relating to Universities and University Colleges](https://lovdata.no/dokument/NL/lov/2024-03-08-9/KAPITTEL_11#%C2%A711-11).
+
+
+**Other guidelines:**
+
+- [Procedures: Appeals of grade](https://www.nord.no/en/student/examinations-and-assessment/for-examiners#procedures-appeals-of-grade)
+
+- [Regu​lations​ relating to studies and examinations at Nord University (PDF)](https://www.nord.no/sites/default/files/2024-11/Forskrift-om-studier-og-eksamen-til-lovdata_EN.pdf)
+
 
 
 --------------------------------------------------------------------------------
