@@ -2544,7 +2544,15 @@ Vi kan likevel ikke gi all skylden til …, hver og en av oss har et ansvar.
 
 ### 导致…结果
 
-et resultat, en <span class="env-green">konsekvens</span>
+et resultat; en <span class="env-green">konsekvens</span>; en følge; en virkning;
+
+som en følge av noe → as a result of sth, because of sth
+
+- Som en følge av din somling har vi mistet bussen! → As a consequence of your dawdling (磨磨蹭蹭), we've missed our bus!
+
+- Hva de faktiske følgene av dette blir, er vanskelig å si. → What the actual consequences of this will be is difficult to say.
+
+- Protesten kan få alvorlige følger. → The protest may have serious consequences.
 
 å gi gode/negative resultalter
 

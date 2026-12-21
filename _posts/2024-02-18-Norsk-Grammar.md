@@ -4205,6 +4205,18 @@ Selve problemet er tid.
 
 --------------------------------------------------------------------------------
 
+## Prefix
+
+«om»: change, repetition, rearrangement, do sth differently
+
+| Norsk             | English                   |
+| ----------------- | ------------------------- |
+| å omgjøre         | to reverse, alter         |
+| å ombestemme seg  | to change one's mind      |
+
+
+
+--------------------------------------------------------------------------------
 
 ## Nyttige Ressurer
 
