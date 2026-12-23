@@ -4213,7 +4213,11 @@ Selve problemet er tid.
 | ----------------- | ------------------------- |
 | å omgjøre         | to reverse, alter         |
 | å ombestemme seg  | to change one's mind      |
+| å omstille        | to rearrange; adapat      |
 
+
+- Vi må omstille oss til en ny situasjon.  
+  → We must adapt to a new situation.
 
 
 --------------------------------------------------------------------------------

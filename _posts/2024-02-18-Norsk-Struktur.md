@@ -2489,8 +2489,17 @@ Dette gjelder også i Norge. → This also applies in Norway.
 - <span class="env-green">En av hovedgrunnene til</span> at disse retningslinjene har kommet, er skjermbruk blant barn.  
   → One of the main reasons for these guidelines is screen use among children.
 
+--------------------------------------------------------------------------------
 
-**«som følge av»**
+«følge» → consequence, outcome
+
+- Protesten kan få alvorlige følger.  
+  → The protest may have serious consequences.
+
+
+**«som (en) følge av»** → as a result of sth, because of sth
+
+«en» is *optional* here. Omitting it is more common.
 
 - Mange mistet jobben *som følge av* finanskrisen.  
   → Many lost their jobs as a result of the financial crisis.
@@ -2498,8 +2507,17 @@ Dette gjelder også i Norge. → This also applies in Norway.
 - <span class="env-green">Som følge av</span> været ble konserten avlyst.  
   → Due to the weather, the concert was canceled.
 
-- Som følge av utviklingen i samfunnet, trenger vi nye regler.  
+- *Som følge av* utviklingen i samfunnet, trenger vi nye regler.  
   → Due to developments in society, we need new rules.
+
+- *Som en følge av* din somling har vi mistet bussen!  
+  → As a consequence of your dawdling (磨磨蹭蹭), we've missed our bus!
+  
+  «å somle» → to dawdle, to procrastinate, to dilly-dally
+
+- Hva de faktiske *følgene av dette* blir, er vanskelig å si.  
+  → What the actual consequences of this will be is difficult to say.
+
 
 注意区别于 «ifølge» → according to; 注意是一个词，不可分开
 
@@ -2508,12 +2526,19 @@ Dette gjelder også i Norge. → This also applies in Norway.
 - <span class="env-green">Ifølge</span> rapporten har arbeidsledigheten økt.  
   → According to the report, unemployment has increased.
 
+
+--------------------------------------------------------------------------------
+
+«**å bli utløst av noe**» → to be triggered by sth
+
+- Brannen ble utløst av en elektrisk feil.  
+  → The fire was triggered by an electrical fault.
+
 --------------------------------------------------------------------------------
 
 **Det er grunn til** å gjøre noe / at … → There is reason to do sth / that …
 
 Det er grunn til å være bekymret for utviklingen i arbeidslivet. [展开说明为什么担心]
-
 
 --------------------------------------------------------------------------------
 
@@ -2546,13 +2571,7 @@ Vi kan likevel ikke gi all skylden til …, hver og en av oss har et ansvar.
 
 et resultat; en <span class="env-green">konsekvens</span>; en følge; en virkning;
 
-som en følge av noe → as a result of sth, because of sth
 
-- Som en følge av din somling har vi mistet bussen! → As a consequence of your dawdling (磨磨蹭蹭), we've missed our bus!
-
-- Hva de faktiske følgene av dette blir, er vanskelig å si. → What the actual consequences of this will be is difficult to say.
-
-- Protesten kan få alvorlige følger. → The protest may have serious consequences.
 
 å gi gode/negative resultalter
 
@@ -2659,6 +2678,38 @@ bøyning: å volde, volder, voldte, har voldt
 
 --------------------------------------------------------------------------------
 
+«utbytte, utbyttet, utbytter, utbyttene» → 1. gain, profit, proceeds; 2. dividend
+
+| Norsk | English |
+| ----- | ------- |
+| å få utbytte av noe | to gain/benefit from sth |
+| aksjeutbytte | stock dividend |
+| læringsutbytte | learning outcome |
+| økonomisk utbytte | financial gain |
+
+- Jeg *fikk mye utbytte av* kurset.  
+  → I gained a lot from the course.
+
+--------------------------------------------------------------------------------
+
+与 resultat, utfall 的区别
+
+- utbytte → gain
+
+  Jeg synes ikke jeg fikk så mye utbytte av møtet.  
+  → I don't think I got much out of the meeting.
+
+- resultat → result
+
+  Hva er resultatet av eksamen?   
+  → What is the result of the exam?
+
+- utfall → outcome
+
+  Hva ble utfallet av diskusjonen?  
+  → What was the outcome of the discussion?
+
+--------------------------------------------------------------------------------
 
 ## 条件
 
