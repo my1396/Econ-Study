@@ -929,6 +929,32 @@ This is similar to <span class="env-green">possessive pronouns</span> in Norwegi
 
 --------------------------------------------------------------------------------
 
+**Selve** → the very, the actual, itself
+
+selve + definite noun → the very + noun, «selve» points to something specific and already known.
+
+**selve vs. selv**
+
+- «selve» is a determiner, emphasizeing the noun it modifies. It is used to highlight the specific identity of the noun it modifies. It is always followed by a definite noun.
+
+  Note: no den/det in front of «selve».
+
+- «selv» is a reflexive pronoun, translated to "oneself". 
+
+Han gjorde det selv.  
+→ He did it himself.
+
+Selve kongen kom.  
+→ The king himself came.
+
+Det var selve poenget.  
+→ That was the very point.
+
+Selve problemet er tid.  
+→ The actual problem is time.
+
+--------------------------------------------------------------------------------
+
 ## Verb + reflexive pronouns
 
 | Norsk           | English                                         |
@@ -4078,146 +4104,6 @@ A: Jo, det gjør jeg vel. / Nei, jeg har ikke så godt appetitt om morgenen.
 | velutdannet       | well-educated             |
 
 velutdannet, velutdannede/velutdannete
-
-
---------------------------------------------------------------------------------
-
-## Suffix
-
-**«-varig»** = lasting, -lasting
-
-| Norsk             | English                   |
-| ----------------- | ------------------------- |
-| kortvarig         | short-lasting             |
-| langvarig         | long-lasting              |
-
-Ved å lære suffikser som danner substantiv eller adjektiv, og dermed lære seg om ordfamilier kan man lære å forstå mange ord selv om de er helt nye. 
-
-For eksempel: En bruk/bruker -å bruke - brukbar/brukt/ubrukelig 
-
-Noen vanlige suffikser som lager **adjektiv** er: 
-
-- -aktig, - bar, -ete, - ig, -lig, -messig (-related), -som, -ær, -isk. 
-
-Noen vanlige suffikser som lager **substantiv**: 
-
-- -er, -ing, -iker, - dom, -else, -sel, -skap, - nad, -het
-
-
-**«-føre»** → conditions
-
-skiføre → skiing conditions  
-kjøreføre → driving conditions
-
-
-**«-farer»** → explorer, traveler
-
-polarfarer → polar explorer  
-oppdagelsesfarer → explorer of discoveries
-
-
-**«-bevarende»** → preserving, conservation
-
-fredsbevarende → peace-preserving  
-miljøbevarende → environmentally preserving
-
-bevarende → preserving, conservation  
-
-- Dette har vært en bedvarende situasjon som har kommet og gått i nesten ett år.  
-  → This has been a persistent situation that has come and gone for almost a year.
-
-tilsvarende → corresponding, equivalent
-
-- Det finnes ikke noe tilsvarende ord på engelsk.  
-  → The word has no equivalent in English.
-
-**«-bar»** → adj. 可…的，能够…的
-
-| Norsk   | English           |
-| ------- | ----------------- |
-| kostbar | costly, expensive |
-| sårbar  | vulnerable        |
-
-være sårbar for noe → be vulnerable to sth
-
-形近词 **sur** → sour, grumpy, bad-tempered
-
-**sår**
-
-- n. wound, sore, ulcer
-- adj. 
-  
-  1. sore, painful (身体哪里)痛
-     
-     sår hals → sore throat
-
-     Halsen min er sår. → My throat is sore.
-  
-  2. (psykisk smertelig) painful, bitter (心理上)痛苦的，苦涩的
-
-     Det var en sår opplevelse for henne. → It was a painful experience for her.
-
-     Det var en sår sannhet. → It was a bitter truth.
-
-     Det var en sår erkjennelse. → It was a painful realization.
-
-     Det var en sår erfaring. → It was a painful experience.
-
-     Det var en sår lærdom. → It was a painful lesson.
-
-     Det var en sår innsikt. → It was a painful insight.
-
-     Det var en sår erkjennelse. → It was a painful realization.
-
-     Det var en sår erfaring. → It was a painful experience.
-
-     Det var en sår lærdom. → It was a painful lesson.
-
-     Det var en sår innsikt. → It was a painful insight.
-
-
---------------------------------------------------------------------------------
-
-**Selve** → the very, the actual, itself
-
-selve + definite noun → the very + noun, «selve» points to something specific and already known.
-
-**selve vs. selv**
-
-- «selve» is a determiner, emphasizeing the noun it modifies. It is used to highlight the specific identity of the noun it modifies. It is always followed by a definite noun.
-
-  Note: no den/det in front of «selve».
-
-- «selv» is a reflexive pronoun, translated to "oneself". 
-
-Han gjorde det selv.  
-→ He did it himself.
-
-Selve kongen kom.  
-→ The king himself came.
-
-Det var selve poenget.  
-→ That was the very point.
-
-Selve problemet er tid.  
-→ The actual problem is time.
-
-
---------------------------------------------------------------------------------
-
-## Prefix
-
-«om»: change, repetition, rearrangement, do sth differently
-
-| Norsk             | English                   |
-| ----------------- | ------------------------- |
-| å omgjøre         | to reverse, alter         |
-| å ombestemme seg  | to change one's mind      |
-| å omstille        | to rearrange; adapat      |
-
-
-- Vi må omstille oss til en ny situasjon.  
-  → We must adapt to a new situation.
 
 
 --------------------------------------------------------------------------------

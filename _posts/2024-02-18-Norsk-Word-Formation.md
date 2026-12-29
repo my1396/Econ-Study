@@ -113,9 +113,18 @@ opplagt adj. 1. obvious, clear 2. be fit, in the mood for sth 状态好
 | å stjele        | stjeler     | stj<span class="env-green">a</span>l | har stj<span class="env-green">å</span>let |
 | å tilby         | tilbyr      | <span class="env-green">tilbød</span> | har tilbudt |
 | å forby         | forbyr      | forbød         | har forbudt           |
+
+| **Infinitive**  | **Presens** | **Preteritum** | **Presens Perfektum** |
+| --------------- | ----------- | -------------- | --------------------- |
 | <span class="env-green">å si</span>   | sier | sa    | har sagt        |
+| å forutsi (to predict) | forutsier | forutsa   | har forutsagt         |
+
+
+| **Infinitive**  | **Presens** | **Preteritum** | **Presens Perfektum** |
+| --------------- | ----------- | -------------- | --------------------- |
 | <span class="env-green">å se</span>   | ser  | så    | har sett        |
 | å sette | setter | s<span class="env-green">a</span>tte | har s<span class="env-green">a</span>tt |
+| å innse (to realize) | innser      | innså          | har innsett           |
 
 **å bli satt ut av noe** → be shocked / stunned by sth
 
@@ -133,7 +142,6 @@ Han ble utsatt for vold/diskriminering/rasisme/svindel.
 
 | **Infinitive**       | **Presens** | **Preteritum** | **Presens Perfektum** |
 | -------------------- | ----------- | -------------- | --------------------- |
-| å innse (to realize) | innser      | innså          | har innsett           |
 | å sitter             | sittter     | satt           | har sittet            |
 | <span class="env-green">å stå</span> | står  | sto            | har stått             |
 | å oppstå (to arise)   | oppstår     | oppsto         | har oppstått          |
@@ -243,6 +251,7 @@ Hun sier at hun vil gjenoppta studiene etter sommeren. → She says she will res
 | ----------------- | ----------- | --------------  | --------------------- |
 | å måtte           | må          | måtte           | har måttet            |
 | å rekke           | rekker      | r<span class="env-green">a</span>kk | har r<span class="env-green">u</span>kket |
+| å brekke          | brekker     | brakk           | har brukket           |
 | å skjønne         | skjønner    | skjønte         | har skjønt            |
 | å virke           | virker      | virket          | har virket            |
 | å sikre           | sikrer      | sikret          | har sikret            |
@@ -285,7 +294,6 @@ steg for steg → step by step
 | ----------------- | ----------- | --------------  | --------------------- |
 | å nyte            | nyter       | nøt             | har nytt              |
 | å bryte           | bryter      | brøt            | har brutt             |
-| å brekke          | brekker     | brakk           | har brukket           |
 
 
 
@@ -875,15 +883,49 @@ primære menneskerettigheter → primary human rights
 
 ## 同词根
 
-动词形变为
+动词形变
 
 - 加后缀作名词
   
   «-ing» / «-else»
+
 - 分词作形容词:
   - «-ende» 现在分词，强调主动性
   - «-et» / «-ert» 过去分词，强调被动性
 
+
+--------------------------------------------------------------------------------
+
+ond, ondt, onde → evil, bad
+
+ondsinnet, ondsinnet, ondsinnede → evil-minded, malicious
+
+---
+
+et grep, grepet, grep, grepene → a grip, grasp
+
+| norsk                | English                  |
+| -------------------- | ------------------------ |
+| et inngrep           | an intervention          |
+| et angrep            | an attack                |
+| et overgrep          | an abuse, violation      |
+
+
+
+
+## Suffix
+
+Ved å lære suffikser som danner substantiv eller adjektiv, og dermed lære seg om ordfamilier kan man lære å forstå mange ord selv om de er helt nye. 
+
+For eksempel: En bruk/bruker -å bruke - brukbar/brukt/ubrukelig 
+
+Noen vanlige suffikser som lager **adjektiv** er: 
+
+- -aktig, - bar, -ete, - ig, -lig, -messig (-related), -som, -ær, -isk. 
+
+Noen vanlige suffikser som lager **substantiv**: 
+
+- -er, -ing, -iker, - dom, -else, -sel, -skap, - nad, -het
 
 ### «-ing» 结尾的名词
 
@@ -968,7 +1010,7 @@ Suffixes that can be added to verbs to form nouns, often with a meaning related 
 | -trang  | en     | …强迫(症) likhetstrang; kontrolltrang (控制欲); kjøpetrang (购物欲); sparetrang (节约欲) |
 | -fremende |      | helsefremmende (health-promoting), miljøfremmende (environmentally friendly) |
 
-«-dyktig» capable of, able to, or proficient in something. 
+«-dyktig» means capable of, able to, or proficient in something. 
 
 | Norsk                 | English                  |
 | --------------------- | ------------------------ |
@@ -981,16 +1023,86 @@ Suffixes that can be added to verbs to form nouns, often with a meaning related 
 
 --------------------------------------------------------------------------------
 
-«-bar» means "-able" / "-ible" in English. 
+«-bar» means "-able" / "-ible" in English → adj. 可…的，能够…的
 
 | Norsk                 | English                  |
 | --------------------- | ------------------------ |
 | holdbar               | durable                  |
 | lesbar                | legible                  |
 | spisbar               | edible                   |
+| kostbar               | costly, expensive        |
+| sårbar                | vulnerable               |
+| forutsigbar           | predictable              |
+
+være sårbar for noe → be vulnerable to sth
+
+形近词 **sur** → sour, grumpy, bad-tempered
+
+**sår**
+
+- n. wound, sore, ulcer
+- adj. 
+  
+  1. sore, painful (身体哪里)痛
+     
+     sår hals → sore throat
+
+     Halsen min er sår. → My throat is sore.
+  
+  2. (psykisk smertelig) painful, bitter (心理上)痛苦的，苦涩的
+
+     Det var en sår opplevelse for henne. → It was a painful experience for her.
+
+     Det var en sår sannhet. → It was a bitter truth.
+
+     Det var en sår erkjennelse. → It was a painful realization.
+
+     Det var en sår erfaring. → It was a painful experience.
+
+     Det var en sår lærdom. → It was a painful lesson.
+
+     Det var en sår innsikt. → It was a painful insight.
 
 
-### Prefix
+--------------------------------------------------------------------------------
+
+**«-varig»** = lasting, -lasting
+
+| Norsk             | English                   |
+| ----------------- | ------------------------- |
+| kortvarig         | short-lasting             |
+| langvarig         | long-lasting              |
+
+**«-føre»** → conditions
+
+skiføre → skiing conditions  
+kjøreføre → driving conditions
+
+
+**«-farer»** → explorer, traveler
+
+polarfarer → polar explorer  
+oppdagelsesfarer → explorer of discoveries
+
+
+**«-bevarende»** → preserving, conservation
+
+fredsbevarende → peace-preserving  
+miljøbevarende → environmentally preserving
+
+bevarende → preserving, conservation  
+
+- Dette har vært en bedvarende situasjon som har kommet og gått i nesten ett år.  
+  → This has been a persistent situation that has come and gone for almost a year.
+
+tilsvarende → corresponding, equivalent
+
+- Det finnes ikke noe tilsvarende ord på engelsk.  
+  → The word has no equivalent in English.
+
+
+
+## Prefix
 
 **«sær-»** → special, unique, particular; comes from «særlig»
 
@@ -999,16 +1111,25 @@ Suffixes that can be added to verbs to form nouns, often with a meaning related 
 | særinteresse          | special interest         |
 | særnorsk              | unique to Norwegian      |
 
-**«om-»** → 1. around, about, concerning; 2. re- (repetition, doing again)
+**«om-»** → 1. around, about, concerning; 2. re- (repetition, doing again); 3. change, rearrangement, doing sth differently
 
 | Norsk                 | English                   |
 | --------------------- | ------------------------- |
 | omverden              | the world around us       |
 | å omtale              | to mention, to refer to   |
 | en omtale             | mention, comment          |
+| å omgjøre             | to reverse, alter         |
+| å ombestemme seg      | to change one's mind      |
+| å omstille            | to rearrange; adapt       |
 | omstilling            | restructuring, transition |
 | en omstart            | a restart                 |
 | å omstarte            | to restart                |
+
+- De politiske fangene er isolert fra omverdenen.  
+  → The political prisoners are isolated from the outside world.
+
+- Vi må omstille oss til en ny situasjon.  
+  → We must adapt to a new situation.
 
 
 **«be-»** → makes the verb transitive or more formal; add intensity or emphasis; 
@@ -1030,6 +1151,7 @@ Suffixes that can be added to verbs to form nouns, often with a meaning related 
 | å avskaffe            | to abolish                |
 | å avbestille          | to cancel (an order)      |
 
+## 一词多性
 
 ### 既作名词又作动词的词
 
@@ -1082,6 +1204,29 @@ støtten → support, aid, assistance
 
 --------------------------------------------------------------------------------
 
+rekke
+
+- v → to reach, to catch
+
+  Hvis du ikke skynder deg, så rekker vi ikke bussen.  
+  → If you don't hurry, we won't catch the bus.
+
+- n → a row, a line, a series
+
+  Vi sto i rekke.  
+  → We stood in a row.
+
+  Husene ligger på rekke.  
+  → The houses are arranged in a row.
+
+  注意与 «på rad» 区分
+
+  tre dager på rad → three days in a row (连续三天)
+
+  Han vant tre ganger på rad. → He won three times in a row.
+
+--------------------------------------------------------------------------------
+
 ### 名词作形容词
 
 *lov* → lovlig
@@ -1097,6 +1242,8 @@ Det er *ro*. → It is calm.
 --------------------------------------------------------------------------------
 
 ## 复合词
+
+**Composite words**
 
 | Norsk                                  | English                            |
 | -------------------------------------- | ---------------------------------- |
