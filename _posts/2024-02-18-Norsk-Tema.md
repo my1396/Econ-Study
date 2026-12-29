@@ -1241,12 +1241,18 @@ Myndighetene prøver å begrense smitte av influensa. → The authorities try to
 | et kjerringråd          | a home remedy, folk medicine       |
 | vondt                   | pain, ache                         |
 | å ha vondt i magen/kroppen | to have pain in the stomachache/body |
-| en smerte, smerten, smerter, smertene  | a pain                             |
+| en smerte, smerten, smerter, smertene  | a pain              |
 | å slanke seg            | to be on a diet                    |
 | å gå ned i vekt         | to lose weight                     |
 | spiseforstyrrelser      | eating disorders 饮食失调          |
+| <span class="env-green">betent</span> | inflamed, infected 发炎的 |
+| Jeg har betente mandler. | I have inflamed tonsils. 扁桃体发炎。|
 
-减肥反弹 
+- Jeg har betennelse i mandlene, så jeg må unngå alkohol og sterk eller irriterende mat.  
+  → I have inflammation in my tonsils, so I must avoid alcohol and spicy or irritating food.
+
+
+减肥反弹
 
 En ny studie viser at folk går opp i vekt *fire ganger så fort* etter de slutter med fedmemedisin *sammenlignet med* andre metoder for vektnedgang.  
 → A new study shows that people gain weight four times as fast after they stop using obesity medication compared to other methods of weight loss.

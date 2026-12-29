@@ -2102,6 +2102,53 @@ Det var lite sosialt <span class="env-green">akseptert</span> (ikke) å gjøre n
 
 --------------------------------------------------------------------------------
 
+## 说明
+
+阐述，表达
+
+| norsk                 | English                   |
+| --------------------- | ------------------------- |
+| å beskrive            | to describe               |
+| å formulere           | to formulate              |
+| å uttrykke            | to express                |
+| å presentere          | to present                |
+| å presisere           | to clarify                |
+| å klargjøre           | to clarify, make clear    |
+| å klarlegge           | to investigate, establish |
+| å forklare            | to explain                |
+| å utdype              | to elaborate              |
+| å definere            | to define                 |
+| å spesifisere         | to specify                |
+| å illustrere          | to illustrate             |
+| å hevde               | to assert, claim          |
+| å nevne               | to mention                |
+| å eksemplifisere      | to exemplify              |
+| å understreke         | to emphasize              |
+| å fremheve            | to highlight              |
+| å gjøre oppmerksom på | to draw attention to      |
+| å poengtere           | to point out              |
+| å påpeke              | to point out              |
+| å fastslå             | to determine, establish   |
+| å konkludere          | to conclude               |
+| å argumentere         | to argue                  |
+| å begrunne            | to justify                |
+
+- Hun formulerte seg veldig tydelig.  
+  → She expressed herself very clearly.
+
+- Kan du spesifisere hvilke variabler du har bruket?  
+  → Can you specify which variables you have used?
+
+
+| norsk                 | English                   |
+| --------------------- | ------------------------- |
+| å tyde på             | to indicate, suggest      |
+
+- Alt tyder på at han lyver.  
+  → Everything indicates that he is lying.
+
+- Alt tydet på at Kang hadde betalt langt mer enn markedsverdi.
+  → Everything indicated that Kang had paid far more than market value.
 
 ## People
 

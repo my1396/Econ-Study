@@ -329,11 +329,13 @@ steg for steg → step by step
 
 ### 动词分词作 adj.
 
+<a id="verb-partisipp-adj"></a>
+
 «-ere» 结尾的动词，分词可以 <span class="env-green">作形容词用</span>。
 
-- [过去分词](#adj-past-partisipp)常以 «-ert» 结尾: 只有单复数形变，无性别变化。E.g, «komplisert, komplisert, kompliserte» for «mas/fem, neut, plural».
+- [过去分词](#adj-past-partisipp) 常以 «-ert» 结尾: 只有单复数形变，无性别变化。E.g, «komplisert, komplisert, kompliserte» for «mas/fem, neut, plural».
 
-- [现在分词](#adj-presens-partisipp)常以 «-ende» 结尾: 无性数变化。E.g, «spennende» has the same form for all genders and numbers.
+- [现在分词](#adj-presens-partisipp) 常以 «-ende» 结尾: 无性数变化。E.g, «spennende» has the same form for all genders and numbers.
 
 | **Infinitive**    | **Presens**   | **Preteritum**  | **Presens Perfektum** | -ende form      |
 | ----------------- | ------------- | --------------  | --------------------- | --------------- |
@@ -927,6 +929,23 @@ Noen vanlige suffikser som lager **substantiv**:
 
 - -er, -ing, -iker, - dom, -else, -sel, -skap, - nad, -het
 
+### 分词作形容词
+
+- «-ende» 相当于 英语的 «-ing»，表示主动性。
+
+- «-et» / «-ert» 相当于 英语的 «-ed»，表示被动性。
+
+性数形变见[此处](#verb-partisipp-adj)。
+
+| verb        | -ende form (present participle) | English | -et form (past participle) | English |
+| ----------- | ------------- | ------------- | ------------ | ---------- |
+| å rase      | rasende       | raging        | | |
+| å øke       | økende        | increasing    | økt          | increased  |
+| å irritere  | irriterende   | irritating    | irritert     | irritated  |
+| å friste    | fristende     | tempting      | | |
+
+
+
 ### «-ing» 结尾的名词
 
 | verb                     | noun            | adjective (participle)      |
@@ -990,6 +1009,7 @@ en advarsel → a warning (not doing sth)
 
 et varsel → a notification, alert, warning
 
+--------------------------------------------------------------------------------
 
 ### Other suffixes
 
@@ -1253,6 +1273,13 @@ Det er *ro*. → It is calm.
 | kundeservice                           | costumer service                   |
 | skjermetid                             | screen time                        |
 | privatliv                              | private life                       |
+| hakeslepp                              | jaw drop                           |
+
+
+hake → jas, chin  
+å slippe → to drop, to let go  
+å få hakeslepp → to be surprised, to be shocked  
+å gi noen hakeslepp → to make someone's jaw drop, to shock someone
 
 
 

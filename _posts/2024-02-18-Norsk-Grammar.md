@@ -2901,12 +2901,13 @@ Hva har dette med saken å gjøre?
 Han skal være der til og med søndag.  
 → He will be there until Sunday.
 
+--------------------------------------------------------------------------------
 
-**med å gjøre noe**
+<span class="env-green">**med å gjøre noe**</span>
 
 | Norsk                           | English                   |
 | ------------------------------- | ------------------------- |
-| å hjelpe med å gjøre noe        | help do sth               |
+| å <span class="env-green">hjelpe</span> med å gjøre noe | help do sth |
 
 Kan du hjelpe meg med dette?  
 → Can you help me with this?
@@ -2917,6 +2918,8 @@ Kan du hjelpe meg med dette?
 | å ha venta lenge med å gjøre noe | have waited a long time before doing something, have delayed doing something |
 
 å ha venta lenge med å gjøre noe → didn't do sth
+
+--------------------------------------------------------------------------------
 
 | Norsk               | English            |
 | ------------------- | ------------------ |
@@ -2994,6 +2997,12 @@ Hva driver du med for tiden?
 | å slurve med å gjøre noe | be sloppy in doing sth |
 
 
+| Norsk                          | English                |
+| ------------------------------ | ---------------------- |
+| å ha problemer med å gjøre noe | have trouble doing sth |
+
+- Det er helt greit å si at du har problemer med å forstå.  
+  → It's perfectly fine to say that you have trouble understanding.
 
 --------------------------------------------------------------------------------
 
@@ -3012,12 +3021,6 @@ snakke med noen om noe = talk with sb about sth
 Hvem snakker du med om dette?  
 → Who are you talking with about this?
 
-| Norsk             | English                   |
-| ----------------- | ------------------------- |
-| å ha problemer med å gjøre noe | have trouble doing sth    |
-
-- Det er helt greit å si at du har problemer med å forstå.  
-  → It's perfectly fine to say that you have trouble understanding.
 
 --------------------------------------------------------------------------------
 
