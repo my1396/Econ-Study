@@ -1,7 +1,7 @@
 ---
 layout: post
 tag: Norsk
-title: "Norsk: Konjunksjoner"
+title: "Norsk Grammar – Konjunksjoner"
 ---
 
 <a class="top-link hide" href="#" id="js-top">↑</a>

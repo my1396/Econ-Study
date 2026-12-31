@@ -342,6 +342,11 @@ Use the following **mock exam** to practice before the actual exam:
       → I believe that Norway as a society benefits from immigration.
 
   - Fordeler <span class="env-green">*med*</span> dette er … → Advantages of this are …
+  
+  - Den største oppsiden er … → The biggest upside is …
+    
+    en oppside → an upside; a positive aspect  
+    en nedside → a downside; a negative aspect
 
 - to make sure …
   
@@ -1268,7 +1273,7 @@ Det kan *muligens* være det beste resultat<span class="env-green">et</span> vi 
 Det er *større sjanse <span class="env-green">for</span> at* de slutter i jobben innen fire år.  
 → There is a larger chance that they quit job within four years.
 
-**Not likely:** Det er lite sannsynlig at …; Det er liten sjanse for at …; Det er mindre trolig at …; Sannsynligheten er lav for at …; Sjansen er lav for at …; Det blir *neppe* … (It is unlikely that …); Det går ikke an at …
+<span class="env-orange">**Not likely:**</span> Det er *lite sannsynlig* at …; Det er *liten sjanse* for at …; Det er mindre trolig at …; Sannsynligheten er lav for at …; Sjansen er lav for at …; Det blir <span class="env-orange">*neppe*</span> … (It is unlikely that …); Det *går ikke an* at …
 
 --------------------------------------------------------------------------------
 
@@ -1491,7 +1496,7 @@ adv.
 
 ## Modalitet
 
-使用情态副词，表示可能性，不确定性，委婉 … 让语言跟优雅。
+使用情态副词，表示可能性，不确定性，委婉 … 让语言更优雅。
 
 > vel, kanskje, muligens, sannsynligvis, 
 > 
@@ -1605,6 +1610,7 @@ Det er et betydningsfullt øyeblikk i livet ditt. → It is a significant moment
 | <span class="env-green">sette / verdsette</span> noe høyt | to highly value sth                |
 | å <span class="env-green">satse</span> på noe             | to go in for sth; to bet on sth    |
 | å prioritere noe                       | to prioritize sth                  |
+| å nedprioritere noe                    | to deprioritize sth                |
 | å *legge vekt på* noe [note vekt here without any article]        | to emphasize sth                   |
 | det er stor vekt på …                  | there is great emphasis on …       |
 | å *skåre høyt* på noe                  | to score high on sth               |
@@ -2116,11 +2122,11 @@ Det var lite sosialt <span class="env-green">akseptert</span> (ikke) å gjøre n
 | å klargjøre           | to clarify, make clear    |
 | å klarlegge           | to investigate, establish |
 | å forklare            | to explain                |
-| å utdype              | to elaborate              |
+| å <span class="env-green">utdype</span> | to elaborate |
 | å definere            | to define                 |
 | å spesifisere         | to specify                |
 | å illustrere          | to illustrate             |
-| å hevde               | to assert, claim          |
+| å <span class="env-green">hevde</span> | to assert, claim |
 | å nevne               | to mention                |
 | å eksemplifisere      | to exemplify              |
 | å understreke         | to emphasize              |

@@ -939,7 +939,18 @@ et grep, grepet, grep, grepene → a grip, grasp
 | et angrep            | an attack                |
 | et overgrep          | an abuse, violation      |
 
+---
 
+-bygge
+
+| norsk                | English                  |
+| -------------------- | ------------------------ |
+| å bygge              | to build                 |
+| en innbygger         | a resident               |
+| å for<span class="env-green">e</span>bygge | to prevent, take precautions |
+| å underbygge         | to support, substantiate |
+| å oppbygge           | to build up, establish   |
+| å nedbygge           | to reduce, scale down    |
 
 
 ## Suffix

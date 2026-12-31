@@ -1,7 +1,7 @@
 ---
 layout: post
 tag: Norsk
-title: "Norsk: Nominale Leddsetninger"
+title: "Norsk Grammar – Nominale Leddsetninger"
 ---
 
 <a class="top-link hide" href="#" id="js-top">↑</a>
@@ -9,16 +9,18 @@ title: "Norsk: Nominale Leddsetninger"
 
 Vi har tre typer leddsetninger: nominale leddsetninger, adjektiviske leddsetninger og adverbiale leddsetninger. 
 
-- **Nominale leddsetninger** har rollen som subjekt, objekt eller predikativ i helsetningen. En nominal leddsetning kan også stå etter en preposisjon (se side 100). 
+- **Nominale leddsetninger** (名词性从句) har rollen som subjekt, objekt eller predikativ i helsetningen. En nominal leddsetning kan også stå etter en preposisjon (se side 100). 
 
-- **Adjektiviske leddsetninger** fungerer ofte som et adjektiv til et substantiv, og de er vanligvis en del av et annet setningsledd sammen med det ordet de beskriver. 
+- **Adjektiviske leddsetninger** (形容词性从句，定语从句) fungerer ofte som et adjektiv til et substantiv, og de er vanligvis en del av et annet setningsledd sammen med det ordet de beskriver. 
 
-- **Adverbiale leddsetninger** er adverbialer (A), ikke setningsadverbialer (a), i helsetningen.
+- **Adverbiale leddsetninger** (副词性从句，状语从句) er adverbialer (A), ikke setningsadverbialer (a), i helsetningen.
 
 
 ## Nominale leddsetninger
 
 Nominale leddsetninger kan være subjekt, objekt eller predikativ i helsetningen. 
+
+整个从句相当于一个名词，可以充当主语，宾语，表语。
 
 Nominale leddsetninger innledes av subjunksjonene: 
 
@@ -32,6 +34,15 @@ Nominale leddsetninger innledes av subjunksjonene:
     *At* han arbeider så mye, er ikke bra.  
     *At* Petra egentlig skulle studere språk, var nytt for alle.
 
+    - "at + clause" as the subject, meaning "the fact that …"
+
+      "Det at + clause" is also common.
+      
+      Det at mange bruker KI for å få svar på spørsmål om egen helse, er ikke noe som vil endre seg med det første.  
+      → The fact that many people use AI to get answers to questions about their own health is not something that will change anytime soon.
+    
+    - Need to add a comma before the main clause.
+  
   - as object (宾语)
     
     «At»引导的从句在句中，可以省略。
@@ -90,7 +101,7 @@ These clauses function in much the same way as a noun phrase, subject, object or
 
 --------------------------------------------------------------------------------
 
-«At» is obligatory in the following cases:
+«At» is *obligatory* in the following cases:
 
 - when the subordinate clause comes first
   
@@ -117,6 +128,8 @@ These clauses function in much the same way as a noun phrase, subject, object or
 
 ## Adjektiviske leddsetninger
 
+定语从句
+
 Adjektiviske leddsetninger bruker vi egentlig på samme måte som adjektiv.
 
 Han har en stor sykkel *som* har plass til to.
@@ -130,16 +143,16 @@ Farmor har ei venninne *som* heter Petra.
 ## Adverbiale leddsetninger
 
 Leddsetninger som er adverbial i helsetningen, kaller vi adverbiale leddsetninger. 
-Adverbiale leddsetninger forteller om tid, sted, årsak, innrømmelse, følge (konsekvens), betingelse, sammenlikning eller måte.
+Adverbiale leddsetninger forteller om tid, sted, årsak, innrømmelse (让步), følge (konsekvens), betingelse (条件), sammenlikning eller måte.
 
-*Hvis* du setter deg her, kan jeg hjelpe deg.  
+*Hvis* du setter deg her, kan jeg hjelpe deg. (条件)  
 → If you sit here, I can help you.
 
-Muzzi var 36 år *da* han og Mari giftet seg.
+Muzzi var 36 år *da* han og Mari giftet seg. (时间)
 
-*Selv om* Muzzi er 38 år nå, ser han mye yngre ut.
+*Selv om* Muzzi er 38 år nå, ser han mye yngre ut. (让步)
 
-Mari har lengre utdanning *enn* det Muzzi har.
+Mari har lengre utdanning *enn* det Muzzi har. (比较)
 
-See <a href="{{site.baseurl}}/2026/03/02/Norsk-Subjunksjoner.html">Norsk: Subjunksjoner</a> for more examples of adverbiale leddsetninger.
+See <a href="{{site.baseurl}}/2026/03/02/Norsk-Subjunksjoner.html">Norsk Grammar: Subjunksjoner</a> for more examples of adverbiale leddsetninger.
 

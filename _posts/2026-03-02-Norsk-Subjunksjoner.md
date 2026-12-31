@@ -1,7 +1,7 @@
 ---
 layout: post
 tag: Norsk
-title: "Norsk: Subjunksjoner"
+title: "Norsk Grammar – Subjunksjoner"
 ---
 
 <a class="top-link hide" href="#" id="js-top">↑</a>
@@ -10,7 +10,7 @@ Seven groups of subordinating conjunctions in Norweigan
 
 "Konjunksjoner" 中文为 "并列连词" 或 "连词"，连接两个独立的句子､ 短语或者名词， 
 
-"Subjunksjoner" 中文为 "从属连词"，引导一个从句 (subordinate clause)，连接主句和从句。
+"Subjunksjoner" 中文为 "<span class="env-green">**从属连词**</span>"，引导一个从句 (subordinate clause)，连接主句和从句。
 
 
 与 "Subjunksjoner" 相关的主要语法点:
