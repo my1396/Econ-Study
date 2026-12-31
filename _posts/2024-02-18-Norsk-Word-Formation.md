@@ -167,7 +167,15 @@ Han ble utsatt for vold/diskriminering/rasisme/svindel.
 | å vite                 | vet         | vi<span class="env-green">ss</span>te  | har visst |
 | å vise                 | viser       | vi<span class="env-green">s</span>te   | har vist  |
 | å innebære (to involve, imply) | innebærer   | innebar        | har innebåret |
+
+| **Infinitive**         | **Presens** | **Preteritum** | **Presens Perfektum** |
+| ---------------------- | ----------- | -------------- | --------------------- |
 | å treffe (to meet)     | treffer     | traff          | har truffet           |
+
+uovertruffen, uovertruffent, uovertrufne → unmatched, unsurpassed, unparalleled 无与伦比的，无可匹敌的
+
+| **Infinitive**         | **Presens** | **Preteritum** | **Presens Perfektum** |
+| ---------------------- | ----------- | -------------- | --------------------- |
 | å fryse                | fryser      | <span class="env-green">frøs</span>    | har frosset |
 | å vinne                | vinner      | vant           | har vunnet            |
 | å vare                 | varer       | varte          | har vart              |
@@ -323,7 +331,11 @@ steg for steg → step by step
 
 | **Infinitive**    | **Presens** | **Preteritum**  | **Presens Perfektum** |
 | ----------------- | ----------- | --------------  | --------------------- |
-| å skjelve (shake) | skjelver    | skalv           | har skjelvet          |
+| å skjelve (shake) | skjelver    | sk<span class="env-green">a</span>lv | har skjelvet |
+| å heve (raise, lift) | hever    | hevde           | har hevd              |
+
+med heved<span class="env-green">e</span> bryn → with raised eyebrows
+
 
 --------------------------------------------------------------------------------
 
@@ -511,17 +523,29 @@ noen **demonstrerende** ungdommer → noen ungdommer som demonstrerer
 | ------------------ | --------------- | --------------- |
 | aktu<span class="env-green">ell</span> | aktu<span class="env-green">elt</span> | aktu<span class="env-green">elle</span> |
 
-- Den *aktuelle* situasjonen er vanskelig.  
-  → The current situation is difficult.
+1. current, present
 
-- Dette er en *aktuell* problemstilling.  
-  → This is a relevant issue.
+   - Den *aktuelle* situasjonen er vanskelig.  
+     → The current situation is difficult.
 
-- Spørsmålet er fortsatt *aktuelt*.  
-  → The question is still relevant.
+2. of current interest, relevant, topical
 
-- Han tok opp et *aktuelt* tema i møtet.
-  → He raised a relevant topic in the meeting.
+   - Dette er en *aktuell* problemstilling.  
+     → This is a relevant issue.
+
+   - Spørsmålet er fortsatt *aktuelt*.  
+     → The question is still relevant.
+
+   - Han tok opp et *aktuelt* tema i møtet.  
+     → He raised a relevant topic in the meeting.
+
+3. under consideration
+   
+   - ikke aktuelt   
+     → not under consideration, out of the question 不予考虑
+     
+     Å selge huset er ikke aktuelt.  
+     → Selling the house is out of the question.
 
 | mas./fem. singular | neuter singular | plural          |
 | ------------------ | --------------- | --------------- |
@@ -648,6 +672,9 @@ Jeg har ikke sett henne på *lenge*. → I haven't seen her for *a long time*.
 | vanskelig          | vanskeligere       | vanskeligst       |
 
 
+| mas./fem. singular | neuter singular | plural | comparative | superlative |
+| ------------------ | --------------- | ------ | ----------- | ----------- |
+| dum    | dumt | dum<span class="env-green">m</span>e  | dummere | dummest |
 
 
 
@@ -1040,6 +1067,19 @@ Suffixes that can be added to verbs to form nouns, often with a meaning related 
 | beslutningsdyktig     | decisive, capable of making decisions 有决策能力的 |
 | konkurransedyktig     | competitive              |
 | betalingsdyktig       | solvent, able to pay debts 有偿付能力的 |
+
+--------------------------------------------------------------------------------
+
+«-riktig» means -appropriate, -correct, 符合…的
+
+| Norsk                 | English                  |
+| --------------------- | ------------------------ |
+| riktig                | correct, right           |
+| moteriktig            | fashionable, in fashion  |
+| tidsriktig            | contemporary, up-to-date |
+| aldersriktig          | age-appropriate          |
+| sesongriktig          | appropriate for the season |
+| politisk riktig       | politically correct 政治正确 |
 
 --------------------------------------------------------------------------------
 

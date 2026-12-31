@@ -2128,6 +2128,7 @@ Det var lite sosialt <span class="env-green">akseptert</span> (ikke) å gjøre n
 | å gjøre oppmerksom på | to draw attention to      |
 | å poengtere           | to point out              |
 | å påpeke              | to point out              |
+| å påstå               | to allege, assert              |
 | å fastslå             | to determine, establish   |
 | å konkludere          | to conclude               |
 | å argumentere         | to argue                  |

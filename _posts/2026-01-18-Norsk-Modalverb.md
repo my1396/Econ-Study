@@ -26,6 +26,15 @@ For example:
 - Jeg sitter alt for mye stille på jobben, så jeg **burde** bevege meg mer.  
   → I sit too much at work, so I (probably) should move more. (more reflective/polite than "bør")
 
+- Kan du hjelpe meg litt?  
+  → Can you help me a bit? (direct)
+  
+  Kunne du hjelpe meg litt?  
+  → Could you help me a bit? (more polite than "kan")
+  
+  Kunne du hjulpet meg litt?  
+  → Could you possibly help me a bit? (more polite than "kunne du hjelpe")
+
 --------------------------------------------------------------------------------
 
 情态动词表达不同的语气:
