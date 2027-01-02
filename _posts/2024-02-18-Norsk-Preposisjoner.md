@@ -259,8 +259,6 @@ Du kan se at «ha mulighet for å gjøre noe» brukes også.
 | Norsk                  | English          |
 | ---------------------- | ---------------- |
 | til frokost            | for breakfast    |
-| glede seg til          | look forward to  |
-| være vant til          | be used to       |
 | være flink til å gjøre | be good at doing |
 
 Han er flink til å synge. → He is good at singing.
@@ -334,7 +332,6 @@ Han er flink i matematikk. → He is good at math.
 | Norsk           | English                 |
 | --------------- | ----------------------- |
 | å grue seg til  | dread, be anxious about |
-| å venne seg til | get used to             |
 
 Jeg gruer meg til eksamen.  → I dread the exam.
 
@@ -343,11 +340,12 @@ Jeg gruer meg til eksamen.  → I dread the exam.
 | Norsk           | English     |
 | --------------- | ----------- |
 | å venne seg til | get used to |
+| være vant til   | be used to   |
 
 - Du må venne deg til det nye klimaet.  
   → You have to get used to the new climate.
 
-- Du må venne deg til den norske maten hvis du skal bo her. 
+- Du må venne deg til den norske maten hvis du skal bo her.  
   → You have to get used to the Norwegian food if you are going to live here.
 
 --------------------------------------------------------------------------------
@@ -357,7 +355,8 @@ Jeg gruer meg til eksamen.  → I dread the exam.
 | <span class="env-green">ha evne til å gjøre</span> | have the ability to  |
 | ha kapasitet til                                   | have the capacity to |
 
-Han har ikke even til å forstå det. → He doesn't have the ability to understand it.
+- Han har ikke even til å forstå det.  
+  → He doesn't have the ability to understand it.
 
 --------------------------------------------------------------------------------
 
@@ -455,6 +454,19 @@ Vi merker det nesten ikke, men hver dag så blir det svakere.
 
 - Det er viktig å *dekke til* maten for å holde den fersk.  
   → It is important to cover the food to keep it fresh.
+
+| Norsk                       | English                 |
+| --------------------------- | ----------------------- |
+| for + adj + til å gjøre noe | too + adj + to do sth   |
+
+- Hun er *for redd til å spise*.  
+  → She is too scared to eat.
+
+- han er *for ung til å kjøre*.  
+  → He is too young to drive.
+
+- Det er *for sent til å rekke toget*.  
+  → It is too late to catch the train.
 
 --------------------------------------------------------------------------------
 

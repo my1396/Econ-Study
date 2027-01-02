@@ -1,7 +1,7 @@
 ---
 layout: post
 tag: Norsk
-title: Norsk Word Formation
+title: "Norsk: Word Formation"
 ---
 
 <a class="top-link hide" href="#" id="js-top">↑</a>
@@ -1195,11 +1195,12 @@ tilsvarende → corresponding, equivalent
 | omstilling            | restructuring, transition |
 | en omstart            | a restart                 |
 | å omstarte            | to restart                |
+| omdømme(n)            | «dømme» means judgement, around-judgement → reputation |
 
-- De politiske fangene er isolert fra omverdenen.  
+- De politiske fangene er isolert fra *omverdenen*.  
   → The political prisoners are isolated from the outside world.
 
-- Vi må omstille oss til en ny situasjon.  
+- Vi må *omstille* oss til en ny situasjon.  
   → We must adapt to a new situation.
 
 
